@@ -1,0 +1,6 @@
+order_id,customer,amount,date
+1,Alice,200,2025-02-01
+2,Bob,150,2025-02-02
+3,Alice,,2025-02-03
+4,Charlie,300,2025-02-04
+5,Bob,125,2025-02-01
